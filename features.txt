@@ -1,0 +1,5 @@
+Características del proyecto:
+
+- Gestión de usuarios
+- Generación de reportes
+- Panel de administración
